@@ -1,6 +1,6 @@
 {
-  "version": "0.9.3",
-  "sha256": "297556f9ffa4c59d221f3adbbb4144449572c160d8f702d26ce1a24447b6e552",
+  "version": "0.9.4",
+  "sha256": "7310322dee8c52f02fc2168967009a2949d82a2304f5f2e88ce68e2bf5635336",
   "electron": "45.8.2",
-  "signature": "sC3mVzNOm7ZHYUHwjthNI4i5v202+TZgL+Hl4FnudQjaShqZB6J0jbpFPO/GffK15qVzy7hckw1CVaNiIOJuDA=="
+  "signature": "iGG5tMzVNS79UA8WxLwGl9YgtCmdIc0jNxeaI0niYzlS2r7MMlHSM7L0WvmHAHXiVIGL7ZS5kWi6ZBLaEYkQDA=="
 }
